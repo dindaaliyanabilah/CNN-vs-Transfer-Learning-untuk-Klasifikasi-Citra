@@ -1,0 +1,2 @@
+https://www.cs.toronto.edu/~kriz/cifar-10-python.tar.gz
+/kaggle/input/datasets/blourdhuraju/dogs-vs-cats-classification
